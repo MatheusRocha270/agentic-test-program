@@ -1,0 +1,9 @@
+{
+  "Nome": "OpenRouter (centinaia di modelli con una chiave)",
+  "Tipo": "openai",
+  "BaseUrl": "https://openrouter.ai/api/v1",
+  "Modello": "NOME-DEL-MODELLO",
+  "ChiaveApiVariabile": "OPENROUTER_API_KEY",
+  "Immagini": false,
+  "ContestoCaratteri": 200000
+}

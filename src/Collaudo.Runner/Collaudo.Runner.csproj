@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>Collaudo.Runner</AssemblyName>
+    <RootNamespace>Collaudo.Runner</RootNamespace>
+    <Description>Agente indipendente dal modello: qualunque API OpenAI-compatibile + strumenti MCP.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Collaudo.Tests" />
+  </ItemGroup>
+
+</Project>

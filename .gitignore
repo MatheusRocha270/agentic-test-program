@@ -1,0 +1,19 @@
+# Build
+bin/
+obj/
+dist/
+*.user
+*.suo
+.vs/
+TestResults/
+packages/
+
+# Dati locali di Collaudo (non vanno nel repository)
+report/
+collaudo-host.json
+config/db/*.bak
+sessione-corrente.json
+
+# Segreti
+.env
+*.key

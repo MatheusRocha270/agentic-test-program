@@ -1,0 +1,10 @@
+{
+  "Nome": "Qwen con visione in locale con Ollama",
+  "Tipo": "openai",
+  "BaseUrl": "http://192.168.1.50:11434/v1",
+  "Modello": "qwen3-vl:32b",
+  "ChiaveApiVariabile": "",
+  "Immagini": true,
+  "Temperatura": 0.2,
+  "ContestoCaratteri": 80000
+}

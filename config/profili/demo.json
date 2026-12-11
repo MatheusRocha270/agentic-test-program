@@ -1,0 +1,14 @@
+{
+  "Nome": "Demo Gestionale (app di prova inclusa in Collaudo)",
+  "AppPath": "C:\\Collaudo\\bin\\demo\\DemoGestionale.exe",
+  "AppArgs": "--export-dir C:\\Collaudo\\export",
+  "NomeProcesso": "DemoGestionale",
+  "ExportDir": "C:\\Collaudo\\export",
+  "FileIniziali": "",
+  "Preparazione": "C:\\Collaudo\\config\\preparazione\\demo.ps1",
+  "Screenshot": "invia",
+  "Modello": "claude-code",
+  "Persona": "frettoloso",
+  "Note": "Gestionale di prova con due schede, Clienti e Fatture, e il menu File per gli export (CSV clienti, Excel fatture, PDF fatture). Le date si scrivono gg/mm/aaaa. Gli export propongono già la cartella di export.",
+  "Database": null
+}

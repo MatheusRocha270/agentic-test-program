@@ -1,0 +1,9 @@
+{
+  "Nome": "OpenAI / ChatGPT via API",
+  "Tipo": "openai",
+  "BaseUrl": "https://api.openai.com/v1",
+  "Modello": "NOME-DEL-MODELLO",
+  "ChiaveApiVariabile": "OPENAI_API_KEY",
+  "Immagini": true,
+  "ContestoCaratteri": 300000
+}

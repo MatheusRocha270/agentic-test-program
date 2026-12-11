@@ -1,0 +1,14 @@
+{
+  "Nome": "Microsoft Excel (prova del sistema)",
+  "AppPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+  "AppArgs": "/x",
+  "NomeProcesso": "EXCEL",
+  "ExportDir": "C:\\Collaudo\\export",
+  "FileIniziali": "C:\\Collaudo\\config\\file-iniziali\\excel",
+  "Preparazione": "",
+  "Screenshot": "invia",
+  "Modello": "claude-code",
+  "Persona": "frettoloso",
+  "Note": "Excel non è un'app WinForms: la griglia delle celle è accessibile solo in parte. Per andare a una cella scrivi il riferimento (es. B2) nella Casella Nome e premi INVIO, poi usa type_text senza ref per scrivere nella cella attiva e press_keys per INVIO/TAB. Per salvare usa F12 (Salva con nome) e scrivi il percorso completo nel campo Nome file.",
+  "Database": null
+}

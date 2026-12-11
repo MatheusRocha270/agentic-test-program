@@ -1,0 +1,9 @@
+{
+  "Nome": "Google Gemini via API",
+  "Tipo": "openai",
+  "BaseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
+  "Modello": "NOME-DEL-MODELLO",
+  "ChiaveApiVariabile": "GEMINI_API_KEY",
+  "Immagini": true,
+  "ContestoCaratteri": 300000
+}

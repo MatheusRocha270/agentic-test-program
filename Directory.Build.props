@@ -1,0 +1,23 @@
+<Project>
+  <!-- Impostazioni comuni a tutti i progetti di Collaudo -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <Deterministic>true</Deterministic>
+
+    <Version>0.1.0</Version>
+    <Product>Collaudo</Product>
+    <Company>Collaudo contributors</Company>
+    <Authors>Collaudo contributors</Authors>
+    <Copyright>Copyright (c) 2026 Collaudo contributors</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Compila per .NET Framework 4.8 anche senza il targeting pack di Visual Studio -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+{
+  "Nome": "Claude via API, con il runner generico",
+  "Tipo": "openai",
+  "BaseUrl": "https://api.anthropic.com/v1",
+  "Modello": "NOME-DEL-MODELLO",
+  "ChiaveApiVariabile": "ANTHROPIC_API_KEY",
+  "Immagini": true,
+  "ContestoCaratteri": 300000
+}

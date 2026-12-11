@@ -1,0 +1,10 @@
+{
+  "Nome": "Modello locale con LM Studio",
+  "Tipo": "openai",
+  "BaseUrl": "http://192.168.1.50:1234/v1",
+  "Modello": "NOME-DEL-MODELLO-CARICATO",
+  "ChiaveApiVariabile": "",
+  "Immagini": false,
+  "Temperatura": 0.2,
+  "ContestoCaratteri": 80000
+}

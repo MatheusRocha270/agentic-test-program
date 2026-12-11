@@ -1,0 +1,20 @@
+{
+  "Nome": "La mia app (copia questo file e rinominalo senza _)",
+  "AppPath": "C:\\Programmi\\MiaApp\\MiaApp.exe",
+  "AppArgs": "",
+  "NomeProcesso": "MiaApp",
+  "ExportDir": "C:\\Collaudo\\export",
+  "FileIniziali": "C:\\Collaudo\\config\\file-iniziali\\mia-app",
+  "Preparazione": "",
+  "Screenshot": "invia",
+  "Modello": "claude-code",
+  "Persona": "scrupoloso",
+  "Note": "Login di test: utente tester, password Test123!. Imposta nelle opzioni dell'app la cartella di export, se esiste l'opzione.",
+  "Database": {
+    "Server": "localhost\\SQLEXPRESS",
+    "Nome": "MiaAppTest",
+    "Backup": "C:\\Collaudo\\config\\db\\miaapp-baseline.bak",
+    "Seed": "",
+    "Verifica": "C:\\Collaudo\\config\\db\\verifica-integrita.sql"
+  }
+}
