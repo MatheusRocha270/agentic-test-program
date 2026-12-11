@@ -17,8 +17,8 @@ Tempo: circa un'ora, quasi tutta per installare Windows nella VM.
 ## 1. Compila
 
 ```powershell
-git clone https://github.com/<tuo-utente>/collaudo.git
-cd collaudo
+git clone https://github.com/MatheusRocha270/agentic-test-program.git
+cd agentic-test-program
 .\build.ps1
 ```
 

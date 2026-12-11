@@ -262,6 +262,19 @@ namespace Collaudo.Runner
                 dropped++;
             }
 
+            // 4. Ultima difesa: un singolo risultato recente enorme (es. read_file di un xlsx lungo) non deve
+            //    far sforare il limite e provocare un errore 400 del modello.
+            if (Size(messages) > _o.MaxChars)
+            {
+                int tetto = Math.Max(2000, _o.MaxChars / 4);
+                for (int i = head; i < messages.Count; i++)
+                    if (messages[i]["content"]?.Type == JTokenType.String)
+                    {
+                        var t = (string)messages[i]["content"];
+                        if (t.Length > tetto) messages[i]["content"] = t.Substring(0, tetto) + " …(accorciato: troppo lungo)";
+                    }
+            }
+
             if (dropped > 0 && !_droppedNoteAdded)
             {
                 messages.Insert(head, Msg("user",

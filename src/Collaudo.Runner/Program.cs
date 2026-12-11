@@ -33,6 +33,9 @@ namespace Collaudo.Runner
             }
 
             Directory.CreateDirectory(o.WorkDir);
+            // Un report rimasto da una sessione precedente farebbe chiudere subito la missione: lo metto da parte.
+            if (File.Exists(o.ReportPath))
+                File.Move(o.ReportPath, o.ReportPath + "." + DateTime.Now.ToString("yyyyMMdd-HHmmss") + ".old");
             var system = string.Join("\n\n", o.SystemFiles.Where(File.Exists).Select(f => File.ReadAllText(f, Encoding.UTF8)));
             var task = File.ReadAllText(o.PromptFile, Encoding.UTF8);
 
